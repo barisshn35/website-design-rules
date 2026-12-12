@@ -1,6 +1,8 @@
-# baris-website-design
+# website-design-rules
 
 Claude Code ve claude.ai için, her web sitesi projesinin başında okunan **tasarım ve geliştirme anayasası**. Konu, proje ya da içerik fark etmez. Amaç: jenerik "yapay zekâ tasarımı" çıkmasını engellemek, doğru skill'lerin kullanılmasını zorunlu kılmak ve eksik bilgiyle ilerlemek yerine soru sormak.
+
+Skill'in adı `baris-website-design` olarak kalır; Claude'un skill klasörü bu adı taşır.
 
 ## İçindekiler
 
@@ -25,15 +27,15 @@ Claude Code ve claude.ai için, her web sitesi projesinin başında okunan **tas
 **Claude Code (her makinede):**
 
 ```bash
-git clone https://github.com/barisshn35/baris-website-design.git
+git clone https://github.com/barisshn35/website-design-rules.git
 mkdir -p ~/.claude/skills/baris-website-design
-cp baris-website-design/SKILL.md ~/.claude/skills/baris-website-design/
+cp website-design-rules/SKILL.md ~/.claude/skills/baris-website-design/
 ```
 
 **Eksik skill'leri kurmak için:**
 
 ```bash
-bash baris-website-design/scripts/install-missing.sh
+bash website-design-rules/scripts/install-missing.sh
 ```
 
 Betik yalnızca başkalarının depolarından skill kurar; onların dosyalarını bu depo dağıtmaz. Çalıştırmadan önce içeriğini oku.
